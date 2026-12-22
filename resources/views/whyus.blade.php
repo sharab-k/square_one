@@ -99,6 +99,9 @@
             <a href="{{ route('pricing') }}" class="mobile-nav-link text-neutral-200 hover:text-white transition duration-300 flex items-center justify-between group py-2 border-b border-neutral-900">
                 <span>Pricing</span> <span class="text-2xl text-neutral-500 group-hover:text-white transition">→</span>
             </a>
+            <a href="{{ route('enterprise') }}" class="mobile-nav-link text-neutral-200 hover:text-white transition duration-300 flex items-center justify-between group py-2 border-b border-neutral-900">
+                <span>Enterprise</span> <span class="text-2xl text-neutral-500 group-hover:text-white transition">→</span>
+            </a>
         </nav>
         <div class="mobile-nav-footer w-full flex flex-col space-y-4 pt-6 border-t border-neutral-900">
             <button class="open-demo-trigger w-full bg-white text-black font-extrabold py-4 rounded-full text-center hover:bg-neutral-200 transition duration-300">
@@ -121,6 +124,7 @@
                 <a href="{{ route('ourwork') }}" class="hover:text-black transition duration-200">Our work</a>
                 <a href="{{ route('whyus') }}" class="text-black transition duration-200">Why us</a>
                 <a href="{{ route('pricing') }}" class="hover:text-black transition duration-200">Pricing</a>
+                <a href="{{ route('enterprise') }}" class="hover:text-black transition duration-200">Enterprise</a>
             </nav>
             
             <div class="flex items-center space-x-4 shrink-0">
@@ -553,118 +557,162 @@
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 items-stretch">
             
-            <div class="relative flex flex-col justify-between p-8 sm:p-10 rounded-[28px] overflow-hidden min-h-[620px] bg-gradient-to-b from-[#e3b6bf] via-[#cb9cb2] to-[#b38da8] transition-all duration-500 hover:scale-[1.01] hover:shadow-[0_40px_90px_-20px_rgba(179,141,168,0.3)] group">
-                <div class="absolute inset-0 bg-white/10 backdrop-blur-3xl pointer-events-none"></div>
+            <!-- Card 1: Briefing Module -->
+            <div class="relative flex flex-col justify-between p-8 sm:p-10 rounded-[32px] overflow-hidden min-h-[640px] bg-gradient-to-b from-[#e8bdc5] via-[#cf9eb3] to-[#ad829f] transition-all duration-500 hover:scale-[1.015] hover:shadow-[0_30px_90px_-15px_rgba(173,130,159,0.45)] border border-white/25 group">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-white/10 pointer-events-none"></div>
                 
-                <div class="absolute inset-0 z-0 pointer-events-none opacity-20 text-white flex items-center justify-center translate-y-[-10%]" style="animation: agentVectorDrift 16s infinite ease-in-out;">
-                    <svg fill="none" stroke="currentColor" stroke-width="0.8" viewBox="0 0 24 24" class="w-72 h-72">
+                <!-- Floating Ambient Vector -->
+                <div class="absolute inset-0 z-0 pointer-events-none opacity-25 text-white flex items-center justify-center translate-y-[-10%]" style="animation: agentVectorDrift 16s infinite ease-in-out;">
+                    <svg fill="none" stroke="currentColor" stroke-width="0.8" viewBox="0 0 24 24" class="w-80 h-80">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
                     </svg>
                 </div>
 
-                <div class="relative z-10">
-                    <h3 class="text-2xl font-medium tracking-tight text-white leading-snug max-w-[240px]">
+                <!-- Top Headline -->
+                <div class="relative z-10 space-y-2">
+                    <span class="inline-block text-[10px] font-bold tracking-[0.25em] uppercase text-white/80 bg-black/15 backdrop-blur-md px-3 py-1 rounded-full border border-white/15">
+                        Briefing Agent
+                    </span>
+                    <h3 class="text-2xl sm:text-[26px] font-semibold tracking-tight text-white leading-tight drop-shadow-sm">
                         Turn scattered thoughts into on-brand briefs
                     </h3>
                 </div>
 
-                <div class="relative z-10 my-auto py-6 w-full max-w-[290px] mx-auto">
-                    <div class="bg-white/90 backdrop-blur-md rounded-2xl p-5 shadow-2xl border border-white/40 space-y-4">
-                        <div class="flex items-center space-x-2 text-[10px] uppercase font-bold tracking-wider text-rose-400">
-                            <span class="w-2 h-2 rounded-full bg-rose-400 animate-pulse"></span>
-                            <span>Briefing Module</span>
+                <!-- Middle Glass Console Card -->
+                <div class="relative z-10 my-auto py-6 w-full max-w-[310px] mx-auto">
+                    <div class="bg-white/95 backdrop-blur-xl rounded-2xl p-6 shadow-[0_20px_50px_rgba(0,0,0,0.18)] border border-white/80 space-y-4 transform transition-transform duration-500 group-hover:scale-105">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-[10px] uppercase font-bold tracking-wider text-rose-500">
+                                <span class="relative flex h-2 w-2">
+                                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75"></span>
+                                    <span class="relative inline-flex rounded-full h-2 w-2 bg-rose-500"></span>
+                                </span>
+                                <span class="font-semibold tracking-widest">Briefing Module</span>
+                            </div>
+                            <span class="text-[9px] font-mono px-2 py-0.5 rounded bg-rose-50 text-rose-600 font-bold border border-rose-100">LIVE</span>
                         </div>
-                        <p class="text-[13px] text-zinc-700 leading-relaxed font-normal">
+                        <p class="text-[13px] text-zinc-800 leading-relaxed font-normal italic">
                             "help me write a brief for social, use our latest campaign concept. formats: reels / short video first..."
                         </p>
                         <div class="w-full h-[1px] bg-zinc-100"></div>
                         <div class="flex justify-between items-center text-[10px] text-zinc-400 font-mono">
-                            <span>S1 ENGINE v2.4</span>
-                            <span class="text-rose-500 font-bold">READY</span>
+                            <span class="tracking-wider">S1 ENGINE v2.4</span>
+                            <span class="text-rose-600 font-bold tracking-wider">READY</span>
                         </div>
                     </div>
                 </div>
 
+                <!-- Bottom Description -->
                 <div class="relative z-10 pt-4">
-                    <p class="text-xs sm:text-[13px] text-white/90 font-normal leading-relaxed">
+                    <p class="text-[13px] sm:text-sm text-white font-normal leading-relaxed drop-shadow-sm bg-black/10 backdrop-blur-sm p-3.5 rounded-xl border border-white/10">
                         The AI Briefing Agent turns rough ideas into clear, actionable briefs, drawing from your Brand Brain to add the right specs, references, and context from the start.
                     </p>
                 </div>
             </div>
 
-            <div class="relative flex flex-col justify-between p-8 sm:p-10 rounded-[28px] overflow-hidden min-h-[620px] bg-gradient-to-b from-[#badcb9] via-[#94bf96] to-[#79a37c] transition-all duration-500 hover:scale-[1.01] hover:shadow-[0_40px_90px_-20px_rgba(121,163,124,0.3)] group">
-                <div class="absolute inset-0 bg-white/10 backdrop-blur-3xl pointer-events-none"></div>
+            <!-- Card 2: Insights Node -->
+            <div class="relative flex flex-col justify-between p-8 sm:p-10 rounded-[32px] overflow-hidden min-h-[640px] bg-gradient-to-b from-[#bfe0bd] via-[#91bd93] to-[#6d9670] transition-all duration-500 hover:scale-[1.015] hover:shadow-[0_30px_90px_-15px_rgba(109,150,112,0.45)] border border-white/25 group">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-white/10 pointer-events-none"></div>
                 
-                <div class="absolute inset-0 z-0 pointer-events-none opacity-20 text-white flex items-center justify-center translate-y-[10%]" style="animation: agentVectorDrift 18s infinite ease-in-out -4s;">
-                    <svg fill="none" stroke="currentColor" stroke-width="0.8" viewBox="0 0 24 24" class="w-72 h-72">
+                <!-- Floating Ambient Vector -->
+                <div class="absolute inset-0 z-0 pointer-events-none opacity-25 text-white flex items-center justify-center translate-y-[10%]" style="animation: agentVectorDrift 18s infinite ease-in-out -4s;">
+                    <svg fill="none" stroke="currentColor" stroke-width="0.8" viewBox="0 0 24 24" class="w-80 h-80">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m9-9H3M12 12l4.5 4.5M12 12l-4.5-4.5M12 12l4.5-4.5M12 12l-4.5 4.5" />
                     </svg>
                 </div>
 
-                <div class="relative z-10">
-                    <h3 class="text-2xl font-medium tracking-tight text-white leading-snug max-w-[260px]">
+                <!-- Top Headline -->
+                <div class="relative z-10 space-y-2">
+                    <span class="inline-block text-[10px] font-bold tracking-[0.25em] uppercase text-white/80 bg-black/15 backdrop-blur-md px-3 py-1 rounded-full border border-white/15">
+                        Insights Agent
+                    </span>
+                    <h3 class="text-2xl sm:text-[26px] font-semibold tracking-tight text-white leading-tight drop-shadow-sm">
                         Get a fresh perspective on your creative work
                     </h3>
                 </div>
 
-                <div class="relative z-10 my-auto py-6 w-full max-w-[290px] mx-auto">
-                    <div class="bg-white/90 backdrop-blur-md rounded-2xl p-5 shadow-2xl border border-white/40 space-y-4">
-                        <div class="flex items-center space-x-2 text-[10px] uppercase font-bold tracking-wider text-emerald-600">
-                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                            <span>Insights Node</span>
+                <!-- Middle Glass Console Card -->
+                <div class="relative z-10 my-auto py-6 w-full max-w-[310px] mx-auto">
+                    <div class="bg-white/95 backdrop-blur-xl rounded-2xl p-6 shadow-[0_20px_50px_rgba(0,0,0,0.18)] border border-white/80 space-y-4 transform transition-transform duration-500 group-hover:scale-105">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-[10px] uppercase font-bold tracking-wider text-emerald-600">
+                                <span class="relative flex h-2 w-2">
+                                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                    <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-600"></span>
+                                </span>
+                                <span class="font-semibold tracking-widest">Insights Node</span>
+                            </div>
+                            <span class="text-[9px] font-mono px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-bold border border-emerald-100">SYNCED</span>
                         </div>
-                        <p class="text-[13px] text-zinc-700 leading-relaxed font-normal">
+                        <p class="text-[13px] text-zinc-800 leading-relaxed font-normal italic">
                             "What exact operational assets has the cross-functional team delivered for the Q3 launch campaign?"
                         </p>
                         <div class="w-full h-[1px] bg-zinc-100"></div>
                         <div class="flex justify-between items-center text-[10px] text-zinc-400 font-mono">
-                            <span>SCAN STATE // COMPLETED</span>
+                            <span class="tracking-wider">SCAN STATE</span>
+                            <span class="text-emerald-700 font-bold tracking-wider">COMPLETED</span>
                         </div>
                     </div>
                 </div>
 
+                <!-- Bottom Description -->
                 <div class="relative z-10 pt-4">
-                    <p class="text-xs sm:text-[13px] text-white/90 font-normal leading-relaxed">
+                    <p class="text-[13px] sm:text-sm text-white font-normal leading-relaxed drop-shadow-sm bg-black/10 backdrop-blur-sm p-3.5 rounded-xl border border-white/10">
                         The AI Insights Agent helps you uncover patterns, gaps and opportunities across your projects, so you can make smarter creative decisions.
                     </p>
                 </div>
             </div>
 
-            <div class="relative flex flex-col justify-between p-8 sm:p-10 rounded-[28px] overflow-hidden min-h-[620px] bg-gradient-to-b from-[#bcdbe7] via-[#94bcd6] to-[#749bb7] transition-all duration-500 hover:scale-[1.01] hover:shadow-[0_40px_90px_-20px_rgba(116,155,183,0.3)] group">
-                <div class="absolute inset-0 bg-white/10 backdrop-blur-3xl pointer-events-none"></div>
+            <!-- Card 3: Generation Pipeline -->
+            <div class="relative flex flex-col justify-between p-8 sm:p-10 rounded-[32px] overflow-hidden min-h-[640px] bg-gradient-to-b from-[#c2dfeb] via-[#8fbad4] to-[#638ba8] transition-all duration-500 hover:scale-[1.015] hover:shadow-[0_30px_90px_-15px_rgba(99,139,168,0.45)] border border-white/25 group">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-white/10 pointer-events-none"></div>
                 
-                <div class="absolute inset-0 z-0 pointer-events-none opacity-20 text-white flex items-center justify-center translate-y-[-5%]" style="animation: agentVectorDrift 14s infinite ease-in-out -2s;">
-                    <svg fill="none" stroke="currentColor" stroke-width="0.8" viewBox="0 0 24 24" class="w-72 h-72">
+                <!-- Floating Ambient Vector -->
+                <div class="absolute inset-0 z-0 pointer-events-none opacity-25 text-white flex items-center justify-center translate-y-[-5%]" style="animation: agentVectorDrift 14s infinite ease-in-out -2s;">
+                    <svg fill="none" stroke="currentColor" stroke-width="0.8" viewBox="0 0 24 24" class="w-80 h-80">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
                     </svg>
                 </div>
 
-                <div class="relative z-10">
-                    <h3 class="text-2xl font-medium tracking-tight text-white leading-snug max-w-[240px]">
+                <!-- Top Headline -->
+                <div class="relative z-10 space-y-2">
+                    <span class="inline-block text-[10px] font-bold tracking-[0.25em] uppercase text-white/80 bg-black/15 backdrop-blur-md px-3 py-1 rounded-full border border-white/15">
+                        Brand Models
+                    </span>
+                    <h3 class="text-2xl sm:text-[26px] font-semibold tracking-tight text-white leading-tight drop-shadow-sm">
                         Create a clearer picture of what’s next
                     </h3>
                 </div>
 
-                <div class="relative z-10 my-auto py-6 w-full max-w-[290px] mx-auto">
-                    <div class="bg-white/90 backdrop-blur-md rounded-2xl p-5 shadow-2xl border border-white/40 space-y-4">
-                        <div class="flex items-center space-x-2 text-[10px] uppercase font-bold tracking-wider text-blue-500">
-                            <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
-                            <span>Generation Pipeline</span>
+                <!-- Middle Glass Console Card -->
+                <div class="relative z-10 my-auto py-6 w-full max-w-[310px] mx-auto">
+                    <div class="bg-white/95 backdrop-blur-xl rounded-2xl p-6 shadow-[0_20px_50px_rgba(0,0,0,0.18)] border border-white/80 space-y-4 transform transition-transform duration-500 group-hover:scale-105">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-[10px] uppercase font-bold tracking-wider text-blue-600">
+                                <span class="relative flex h-2 w-2">
+                                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                                    <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
+                                </span>
+                                <span class="font-semibold tracking-widest">Generation Pipeline</span>
+                            </div>
+                            <span class="text-[9px] font-mono px-2 py-0.5 rounded bg-blue-50 text-blue-700 font-bold border border-blue-100">ACTIVE</span>
                         </div>
-                        <p class="text-[13px] text-zinc-700 leading-relaxed font-normal">
+                        <p class="text-[13px] text-zinc-800 leading-relaxed font-normal italic">
                             "Got it! Here are the localized dynamic image generation variations for the Q1 Art Direction maps..."
                         </p>
                         <div class="w-full h-[1px] bg-zinc-100"></div>
                         <div class="flex justify-between items-center text-[10px] text-zinc-400 font-mono">
-                            <span>RENDERS // 4 ACTIVE</span>
+                            <span class="tracking-wider">RENDERS</span>
+                            <span class="text-blue-600 font-bold tracking-wider">4 RUNNING</span>
                         </div>
                     </div>
                 </div>
 
+                <!-- Bottom Description -->
                 <div class="relative z-10 pt-4">
-                    <p class="text-xs sm:text-[13px] text-white/90 font-normal leading-relaxed">
+                    <p class="text-[13px] sm:text-sm text-white font-normal leading-relaxed drop-shadow-sm bg-black/10 backdrop-blur-sm p-3.5 rounded-xl border border-white/10">
                         Brand Models make it easy to generate on-brand visuals, so you can explore directions or try new ideas before work moves into production.
                     </p>
                 </div>
@@ -1067,34 +1115,52 @@
                     <p class="text-xs md:text-sm text-zinc-400 leading-relaxed max-w-sm">
                         The modern creative subscription model engineered for fast-growing enterprises, product teams, and high-velocity marketing pipelines.
                     </p>
+                    <div class="pt-3 flex items-center gap-3">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center hover:scale-110 shadow-md hover:shadow-lg transition-transform duration-300">
+                            <img src="{{ asset('assets/img/social/facebook.svg') }}" alt="Facebook" class="w-full h-full object-cover">
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center hover:scale-110 shadow-md hover:shadow-lg transition-transform duration-300">
+                            <img src="{{ asset('assets/img/social/instagram.svg') }}" alt="Instagram" class="w-full h-full object-cover">
+                        </a>
+                        <a href="https://t.me" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center hover:scale-110 shadow-md hover:shadow-lg transition-transform duration-300">
+                            <img src="{{ asset('assets/img/social/telegram.svg') }}" alt="Telegram" class="w-full h-full object-cover">
+                        </a>
+                    </div>
                 </div>
                 <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                     <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Platform</h4>
                     <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                        <li><a href="#" class="hover:text-white transition">Capabilities</a></li>
-                        <li><a href="#" class="hover:text-white transition">How it Works</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Capabilities</a></li>
+                        <li><a href="{{ route('ourwork') }}" class="hover:text-white transition">How it Works</a></li>
                         <li><a href="{{ route('pricing') }}" class="hover:text-white transition">Pricing Models</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Integrations</a></li>
                     </ul>
                 </div>
                 <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                     <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Solutions</h4>
                     <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                        <li><a href="#" class="hover:text-white transition">Enterprise Scale</a></li>
-                        <li><a href="#" class="hover:text-white transition">Growth Marketing</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Enterprise Scale</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Growth Marketing</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Product Design</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">For Agencies</a></li>
                     </ul>
                 </div>
                 <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                     <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Resources</h4>
                     <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                        <li><a href="#" class="hover:text-white transition">Case Studies</a></li>
-                        <li><a href="#" class="hover:text-white transition">Design Ops Guides</a></li>
+                        <li><a href="{{ route('ourwork') }}" class="hover:text-white transition">Case Studies</a></li>
+                        <li><a href="{{ route('whyus') }}" class="hover:text-white transition">Design Ops Guides</a></li>
+                        <li><a href="{{ route('whyus') }}" class="hover:text-white transition">Journal & News</a></li>
+                        <li><a href="{{ route('whyus') }}" class="hover:text-white transition">Careers</a></li>
                     </ul>
                 </div>
                 <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                     <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Support</h4>
                     <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
-                        <li><a href="#" class="hover:text-white transition">Help Desk</a></li>
+                        <li><a href="{{ route('contact') }}" class="hover:text-white transition text-white font-medium">Contact Us</a></li>
+                        <li><a href="{{ route('contact') }}" class="hover:text-white transition">Help Desk</a></li>
+                        <li><a href="{{ route('contact') }}" class="hover:text-white transition">System Status</a></li>
+                        <li><a href="{{ route('contact') }}" class="hover:text-white transition">Security Vault</a></li>
                     </ul>
                 </div>
             </div>

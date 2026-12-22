@@ -103,6 +103,9 @@
             <a href="{{ route('pricing') }}" class="mobile-nav-link text-neutral-200 hover:text-white transition duration-300 flex items-center justify-between group py-2 border-b border-neutral-900">
                 <span>Pricing</span> <span class="text-2xl text-neutral-500 group-hover:text-white transition">→</span>
             </a>
+            <a href="{{ route('enterprise') }}" class="mobile-nav-link text-neutral-200 hover:text-white transition duration-300 flex items-center justify-between group py-2 border-b border-neutral-900">
+                <span>Enterprise</span> <span class="text-2xl text-neutral-500 group-hover:text-white transition">→</span>
+            </a>
         </nav>
         <div class="mobile-nav-footer w-full flex flex-col space-y-4 pt-6 border-t border-neutral-900">
             <button class="open-demo-trigger w-full bg-white text-black font-extrabold py-4 rounded-full text-center hover:bg-neutral-200 transition duration-300">
@@ -125,6 +128,7 @@
                 <a href="{{ route('ourwork') }}" class="text-black transition duration-200">Our work</a>
                 <a href="{{ route('whyus') }}" class="hover:text-black transition duration-200">Why us</a>
                 <a href="{{ route('pricing') }}" class="hover:text-black transition duration-200">Pricing</a>
+                <a href="{{ route('enterprise') }}" class="hover:text-black transition duration-200">Enterprise</a>
             </nav>
             
             <div class="flex items-center space-x-4 shrink-0">
@@ -168,57 +172,65 @@
         </section>
 
         <!-- SECTION 2: ADAPTIVE REAL VECTOR MARQUEE SHOWCASE (Autoplay + Scroll Speed Override Loop) -->
-        <section id="brand-marquee-showcase" class="w-full bg-[#FCFDFA] py-16 md:py-20 border-t border-zinc-100/30">
-            <div class="w-full text-center px-6 mb-12 md:mb-16">
+        <section id="brand-marquee-showcase" class="w-full bg-[#FCFDFA] py-14 md:py-18 border-t border-zinc-100/30">
+            <div class="w-full text-center px-6 mb-10 md:mb-14">
                 <h3 class="text-xl sm:text-2xl md:text-3xl lg:text-[34px] font-normal tracking-tight max-w-4xl mx-auto text-neutral-900 leading-tight">
                     Selected live work from our recent client portfolio—real websites, storefronts, and digital experiences built to perform.
                 </h3>
-                <span class="text-[10px] md:text-xs font-bold tracking-[0.25em] uppercase text-neutral-400 block mt-10 md:mt-12">
+                <span class="text-[10px] md:text-xs font-bold tracking-[0.25em] uppercase text-neutral-400 block mt-8 md:mt-10">
                     TRUSTED BY THE WORLD'S BIGGEST BRANDS
                 </span>
             </div>
 
             <!-- Custom Continuous Marquee Container Loop Layer -->
-            <div class="marquee-container opacity-85 hover:opacity-100 transition-opacity duration-300">
-                <div class="marquee-wrapper gap-10 md:gap-16 pr-10 md:pr-16 flex items-center">
-                    <div class="flex items-center gap-8 md:gap-12 shrink-0">
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">WolaNin Aesthetics</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">YY Aesthetics</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Laser Zentrum Heidelberg</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Asandra MD</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Lvate</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Our Real Success</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">High Key Agency</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Roof Plumber Sydney</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Ammanah Legal</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Scribble MH</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Miras</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Rawayat</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Laam</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Echelon Financial</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Yingli Solar</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Sundial Home</span>
+            <div class="marquee-container opacity-100 transition-opacity duration-300">
+                <div class="marquee-wrapper gap-6 md:gap-8 pr-6 md:pr-8 flex items-center">
+                    
+                    <!-- First Loop Group (All 16 Logos) -->
+                    <div class="flex items-center gap-5 md:gap-7 shrink-0">
+                        <img src="{{ asset('assets/img/brands/Logo-Wolanin-MD-Aesthetics-green-1.png') }}" alt="WolaNin Aesthetics" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                        <img src="{{ asset('assets/img/brands/YY_black.svg') }}" alt="YY Aesthetics" class="h-8 md:h-10 w-auto max-w-[70px] md:max-w-[90px] object-contain shrink-0 filter contrast-125 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                        <img src="{{ asset('assets/img/brands/Bildschirmfoto_2026-08-21_um_14.28.06_1200x.webp') }}" alt="Laser Zentrum Heidelberg" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[175px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/asandra-black.png') }}" alt="Asandra MD" class="h-8 md:h-10 w-auto max-w-[125px] md:max-w-[155px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/Screenshot_2024-08-05_163649-removebg-preview-1.webp') }}" alt="Lvate" class="h-8 md:h-10 w-auto max-w-[105px] md:max-w-[130px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/Website-Logo-Deisgn3d-Realsuccess.png') }}" alt="Our Real Success" class="h-9 md:h-11 w-auto max-w-[125px] md:max-w-[160px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/1669607025592.png') }}" alt="High Key Agency" class="h-8 md:h-10 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/RoofPlumbingLogo.webp') }}" alt="Roof Plumber Sydney" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/main_logo2.png') }}" alt="Ammanah Legal" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                        <img src="{{ asset('assets/img/brands/text-scrib-scaled.png') }}" alt="Scribble MH" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/miras-clean.png') }}" alt="Miras" class="h-8 md:h-10 w-auto max-w-[110px] md:max-w-[135px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/rawayat-sng-logo_852e6ecd-adb3-411c-99f2-779d03c76c35.avif') }}" alt="Rawayat" class="h-9 md:h-11 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-8px] md:mr-[-14px]">
+                        <img src="{{ asset('assets/img/brands/ECHELON-LOGO-722x177px.webp') }}" alt="Echelon Financial" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/laam-clean.png') }}" alt="Laam" class="h-7 md:h-9 w-auto max-w-[110px] md:max-w-[140px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/logo-1.png') }}" alt="Yingli Solar" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/sundial-black.png') }}" alt="Sundial Home" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
                     </div>
-                    <div class="flex items-center gap-8 md:gap-12 shrink-0" aria-hidden="true">
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">WolaNin Aesthetics</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">YY Aesthetics</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Laser Zentrum Heidelberg</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Asandra MD</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Lvate</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Our Real Success</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">High Key Agency</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Roof Plumber Sydney</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Ammanah Legal</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Scribble MH</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Miras</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Rawayat</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Laam</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Echelon Financial</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Yingli Solar</span>
-                        <span class="text-sm md:text-lg font-semibold tracking-wide text-neutral-700">Sundial Home</span>
+
+                    <!-- Duplicate Loop Group (For Seamless Scrolling) -->
+                    <div class="flex items-center gap-5 md:gap-7 shrink-0" aria-hidden="true">
+                        <img src="{{ asset('assets/img/brands/Logo-Wolanin-MD-Aesthetics-green-1.png') }}" alt="WolaNin Aesthetics" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                        <img src="{{ asset('assets/img/brands/YY_black.svg') }}" alt="YY Aesthetics" class="h-8 md:h-10 w-auto max-w-[70px] md:max-w-[90px] object-contain shrink-0 filter contrast-125 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                        <img src="{{ asset('assets/img/brands/Bildschirmfoto_2026-08-21_um_14.28.06_1200x.webp') }}" alt="Laser Zentrum Heidelberg" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[175px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/asandra-black.png') }}" alt="Asandra MD" class="h-8 md:h-10 w-auto max-w-[125px] md:max-w-[155px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/Screenshot_2024-08-05_163649-removebg-preview-1.webp') }}" alt="Lvate" class="h-8 md:h-10 w-auto max-w-[105px] md:max-w-[130px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/Website-Logo-Deisgn3d-Realsuccess.png') }}" alt="Our Real Success" class="h-9 md:h-11 w-auto max-w-[125px] md:max-w-[160px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/1669607025592.png') }}" alt="High Key Agency" class="h-8 md:h-10 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/RoofPlumbingLogo.webp') }}" alt="Roof Plumber Sydney" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/main_logo2.png') }}" alt="Ammanah Legal" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                        <img src="{{ asset('assets/img/brands/text-scrib-scaled.png') }}" alt="Scribble MH" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/miras-clean.png') }}" alt="Miras" class="h-8 md:h-10 w-auto max-w-[110px] md:max-w-[135px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/rawayat-sng-logo_852e6ecd-adb3-411c-99f2-779d03c76c35.avif') }}" alt="Rawayat" class="h-9 md:h-11 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-8px] md:mr-[-14px]">
+                        <img src="{{ asset('assets/img/brands/ECHELON-LOGO-722x177px.webp') }}" alt="Echelon Financial" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/laam-clean.png') }}" alt="Laam" class="h-7 md:h-9 w-auto max-w-[110px] md:max-w-[140px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/logo-1.png') }}" alt="Yingli Solar" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                        <img src="{{ asset('assets/img/brands/sundial-black.png') }}" alt="Sundial Home" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
                     </div>
                 </div>
+
+                
             </div>
+
+
         </section>
 
         <!-- PREMIUM RESPONSIVE 8-PROJECT SCREEN BLOCK MATRIX -->
@@ -229,11 +241,8 @@
                 <!-- Project 1: WolaNin Aesthetics -->
                 <div class="project-column group relative h-[65vh] lg:h-full overflow-hidden border-b lg:border-b-0 lg:border-r border-zinc-200/40 bg-[#FF5200] flex flex-col justify-between p-8 md:p-14 text-white cursor-pointer" data-project="wolanin">
                     <div class="absolute inset-0 z-0 scale-100 transition-transform duration-700 ease-out group-hover:scale-[1.02] overflow-hidden">
-                        <div class="project-media-grid w-full h-full grid grid-cols-2 grid-rows-2 p-4 gap-4 bg-[#FF5200] transition-all duration-500">
-                            <div class="rounded-xl overflow-hidden shadow-md bg-[#e24900]"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover" alt="WolaNin Aesthetics"></div>
-                            <div class="rounded-xl overflow-hidden shadow-md bg-[#e24900]"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover" alt="WolaNin Aesthetics"></div>
-                            <div class="rounded-xl overflow-hidden shadow-md bg-[#e24900]"><img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover" alt="WolaNin Aesthetics"></div>
-                            <div class="rounded-xl overflow-hidden shadow-md bg-[#e24900]"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover" alt="WolaNin Aesthetics"></div>
+                        <div class="project-media-grid w-full h-full bg-[#e24900] relative transition-all duration-500">
+                            <img src="{{ asset('assets/img/projects/wolanin.jpg') }}" class="w-full h-full object-cover brightness-95" alt="WolaNin Aesthetics">
                         </div>
                         <div class="project-blur-layer absolute inset-0 bg-black/50 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500 flex flex-col justify-center px-6 md:px-16 text-left">
                             <div class="max-w-md space-y-4 transform translate-y-6 transition-transform duration-500 project-info-text">
@@ -253,9 +262,11 @@
                     <div class="custom-hover-circle absolute pointer-events-none opacity-0 scale-50 bg-white text-black font-semibold text-xs rounded-full hidden lg:flex items-center justify-center shadow-2xl z-30 transition-all duration-300 ease-out" style="width: 90px; height: 90px; transform: translate(-50%, -50%);">
                         <span class="circle-text font-bold">Visit</span>
                     </div>
-                    <div class="relative z-10 w-full pt-12 project-footer-meta">
-                        <h3 class="text-2xl md:text-3xl tracking-tight font-normal mb-1">WolaNin Aesthetics</h3>
-                        <a href="https://wolanin-aesthetics.de/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/80 font-medium hover:text-white transition">Open live site →</a>
+                    <div class="relative z-10 w-full pt-12 project-footer-meta flex flex-col items-start gap-2">
+                        <div class="h-10 md:h-12 w-auto max-w-[200px] flex items-center justify-start filter drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+                            <img src="{{ asset('assets/img/brands/wolanin-white.png') }}?v={{ time() }}" alt="WolaNin Aesthetics" class="h-full w-auto object-contain">
+                        </div>
+                        <a href="https://wolanin-aesthetics.de/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/90 font-medium hover:text-white transition drop-shadow-sm">Open live site →</a>
                     </div>
                 </div>
 
@@ -263,7 +274,7 @@
                 <div class="project-column group relative h-[65vh] lg:h-full overflow-hidden bg-[#00A4EF] flex flex-col justify-between p-8 md:p-14 text-white cursor-pointer" data-project="yyaesthetics">
                     <div class="absolute inset-0 z-0 scale-100 transition-transform duration-700 ease-out group-hover:scale-[1.02] overflow-hidden">
                         <div class="project-media-grid w-full h-full bg-[#004B87] relative transition-all duration-500">
-                            <img src="https://images.unsplash.com/photo-1616469829581-73993eb86b02?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover brightness-95" alt="YY Aesthetics">
+                            <img src="{{ asset('assets/img/projects/yy-aesthetics.jpg') }}" class="w-full h-full object-cover brightness-95" alt="YY Aesthetics">
                         </div>
                         <div class="project-blur-layer absolute inset-0 bg-black/50 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500 flex flex-col justify-center px-6 md:px-16 text-left">
                             <div class="max-w-md space-y-4 transform translate-y-6 transition-transform duration-500 project-info-text">
@@ -283,29 +294,31 @@
                     <div class="custom-hover-circle absolute pointer-events-none opacity-0 scale-50 bg-white text-black font-semibold text-xs rounded-full hidden lg:flex items-center justify-center shadow-2xl z-30 transition-all duration-300 ease-out" style="width: 90px; height: 90px; transform: translate(-50%, -50%);">
                         <span class="circle-text font-bold">Visit</span>
                     </div>
-                    <div class="relative z-10 w-full pt-12 project-footer-meta">
-                        <h3 class="text-2xl md:text-3xl tracking-tight font-normal mb-1">YY Aesthetics</h3>
-                        <a href="https://yyaesthetics.com/en/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/80 font-medium hover:text-white transition">Open live site →</a>
+                    <div class="relative z-10 w-full pt-12 project-footer-meta flex flex-col items-start gap-2">
+                        <div class="h-9 md:h-11 w-auto max-w-[120px] flex items-center justify-start filter drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+                            <img src="{{ asset('assets/img/brands/YY_white.svg') }}" alt="YY Aesthetics" class="h-full w-auto object-contain">
+                        </div>
+                        <a href="https://yyaesthetics.com/en/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/90 font-medium hover:text-white transition drop-shadow-sm">Open live site →</a>
                     </div>
                 </div>
             </div>
 
             <!-- ROW 2 (Projects 3 & 4) -->
             <div class="w-full min-h-[60vh] lg:h-screen grid grid-cols-1 lg:grid-cols-2 border-b border-zinc-200/30">
-                <!-- Project 3: Laser Zentrum Heidelberg -->
-                <div class="project-column group relative h-[65vh] lg:h-full overflow-hidden border-b lg:border-b-0 lg:border-r border-zinc-200/40 bg-[#111111] flex flex-col justify-between p-8 md:p-14 text-white cursor-pointer" data-project="laserzentrum">
+                <!-- Project 3: Skincrew -->
+                <div class="project-column group relative h-[65vh] lg:h-full overflow-hidden border-b lg:border-b-0 lg:border-r border-zinc-200/40 bg-[#111111] flex flex-col justify-between p-8 md:p-14 text-white cursor-pointer" data-project="skincrew">
                     <div class="absolute inset-0 z-0 scale-100 transition-transform duration-700 ease-out group-hover:scale-[1.02] overflow-hidden">
                         <div class="project-media-grid w-full h-full bg-[#222222] relative transition-all duration-500">
-                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover opacity-80" alt="Laser Zentrum Heidelberg">
+                            <img src="{{ asset('assets/img/projects/laserzentrum.webp') }}" class="w-full h-full object-cover brightness-95" alt="Skincrew">
                         </div>
                         <div class="project-blur-layer absolute inset-0 bg-black/60 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500 flex flex-col justify-center px-6 md:px-16 text-left">
                             <div class="max-w-md space-y-4 transform translate-y-6 transition-transform duration-500 project-info-text">
                                 <span class="text-[10px] font-bold tracking-widest uppercase text-white bg-neutral-800 px-3 py-1 rounded-full">Live Project</span>
-                                <h3 class="text-2xl md:text-4xl font-normal text-white font-serif">Medical website crafted for trust and clarity</h3>
-                                <p class="text-xs md:text-sm text-zinc-200 leading-relaxed font-light">We shaped a clean, modern WordPress website for a medical clinic focused on patient confidence and local discovery.</p>
+                                <h3 class="text-2xl md:text-4xl font-normal text-white font-serif">Medical aesthetic care crafted for trust and elegance</h3>
+                                <p class="text-xs md:text-sm text-zinc-200 leading-relaxed font-light">We shaped a clean, modern digital presence for medical aesthetics focused on client confidence and premium experiences.</p>
                                 <div class="pt-2 flex items-center gap-4 text-[11px] font-bold tracking-wider uppercase text-white">
                                     <div><span class="text-neutral-400 mr-1.5">●</span> WordPress</div>
-                                    <div><span class="text-neutral-400 mr-1.5">●</span> Medical</div>
+                                    <div><span class="text-neutral-400 mr-1.5">●</span> Aesthetics</div>
                                 </div>
                             </div>
                         </div>
@@ -316,9 +329,11 @@
                     <div class="custom-hover-circle absolute pointer-events-none opacity-0 scale-50 bg-white text-black font-semibold text-xs rounded-full hidden lg:flex items-center justify-center shadow-2xl z-30 transition-all duration-300 ease-out" style="width: 90px; height: 90px; transform: translate(-50%, -50%);">
                         <span class="circle-text font-bold">Visit</span>
                     </div>
-                    <div class="relative z-10 w-full pt-12 project-footer-meta">
-                        <h3 class="text-2xl md:text-3xl tracking-tight font-normal mb-1">Laser Zentrum Heidelberg</h3>
-                        <a href="https://laserzentrum-heidelberg.de/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/80 font-medium hover:text-white transition">Open live site →</a>
+                    <div class="relative z-10 w-full pt-12 project-footer-meta flex flex-col items-start gap-2">
+                        <div class="h-9 md:h-11 w-auto max-w-[210px] flex items-center justify-start filter drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+                            <img src="{{ asset('assets/img/brands/skincrew-logo.webp') }}" alt="Skincrew" class="h-full w-auto object-contain">
+                        </div>
+                        <a href="https://skincrew.de/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/90 font-medium hover:text-white transition drop-shadow-sm">Open live site →</a>
                     </div>
                 </div>
 
@@ -326,7 +341,7 @@
                 <div class="project-column group relative h-[65vh] lg:h-full overflow-hidden bg-[#635BFF] flex flex-col justify-between p-8 md:p-14 text-white cursor-pointer" data-project="miras">
                     <div class="absolute inset-0 z-0 scale-100 transition-transform duration-700 ease-out group-hover:scale-[1.02] overflow-hidden">
                         <div class="project-media-grid w-full h-full bg-[#4d44e0] relative transition-all duration-500">
-                            <img src="https://images.unsplash.com/photo-1557683316-973673baf926?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover brightness-90" alt="Miras">
+                            <img src="{{ asset('assets/img/projects/miras.webp') }}" class="w-full h-full object-cover brightness-95" alt="Miras">
                         </div>
                         <div class="project-blur-layer absolute inset-0 bg-black/50 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500 flex flex-col justify-center px-6 md:px-16 text-left">
                             <div class="max-w-md space-y-4 transform translate-y-6 transition-transform duration-500 project-info-text">
@@ -346,9 +361,11 @@
                     <div class="custom-hover-circle absolute pointer-events-none opacity-0 scale-50 bg-white text-black font-semibold text-xs rounded-full hidden lg:flex items-center justify-center shadow-2xl z-30 transition-all duration-300 ease-out" style="width: 90px; height: 90px; transform: translate(-50%, -50%);">
                         <span class="circle-text font-bold">Visit</span>
                     </div>
-                    <div class="relative z-10 w-full pt-12 project-footer-meta">
-                        <h3 class="text-2xl md:text-3xl tracking-tight font-normal mb-1">Miras</h3>
-                        <a href="https://miras.com.pk/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/80 font-medium hover:text-white transition">Open live site →</a>
+                    <div class="relative z-10 w-full pt-12 project-footer-meta flex flex-col items-start gap-2">
+                        <div class="h-10 md:h-12 w-auto max-w-[170px] flex items-center justify-start filter drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+                            <img src="{{ asset('assets/img/brands/miras-urdu-white.png') }}" alt="Miras میراث" class="h-full w-auto object-contain">
+                        </div>
+                        <a href="https://miras.com.pk/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/90 font-medium hover:text-white transition drop-shadow-sm">Open live site →</a>
                     </div>
                 </div>
             </div>
@@ -359,7 +376,7 @@
                 <div class="project-column group relative h-[65vh] lg:h-full overflow-hidden border-b lg:border-b-0 lg:border-r border-zinc-200/40 bg-[#FF5A5F] flex flex-col justify-between p-8 md:p-14 text-white cursor-pointer" data-project="rawayat">
                     <div class="absolute inset-0 z-0 scale-100 transition-transform duration-700 ease-out group-hover:scale-[1.02] overflow-hidden">
                         <div class="project-media-grid w-full h-full bg-[#e14f53] relative transition-all duration-500">
-                            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover" alt="Rawayat">
+                            <img src="{{ asset('assets/img/projects/rawayat.jpg') }}" class="w-full h-full object-cover brightness-95" alt="Rawayat">
                         </div>
                         <div class="project-blur-layer absolute inset-0 bg-black/50 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500 flex flex-col justify-center px-6 md:px-16 text-left">
                             <div class="max-w-md space-y-4 transform translate-y-6 transition-transform duration-500 project-info-text">
@@ -379,9 +396,11 @@
                     <div class="custom-hover-circle absolute pointer-events-none opacity-0 scale-50 bg-white text-black font-semibold text-xs rounded-full hidden lg:flex items-center justify-center shadow-2xl z-30 transition-all duration-300 ease-out" style="width: 90px; height: 90px; transform: translate(-50%, -50%);">
                         <span class="circle-text font-bold">Visit</span>
                     </div>
-                    <div class="relative z-10 w-full pt-12 project-footer-meta">
-                        <h3 class="text-2xl md:text-3xl tracking-tight font-normal mb-1">Rawayat</h3>
-                        <a href="https://rawayat.com.pk/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/80 font-medium hover:text-white transition">Open live site →</a>
+                    <div class="relative z-10 w-full pt-12 project-footer-meta flex flex-col items-start gap-2">
+                        <div class="h-10 md:h-12 w-auto max-w-[160px] flex items-center justify-start filter drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+                            <img src="{{ asset('assets/img/brands/rawayat-sng-logo_852e6ecd-adb3-411c-99f2-779d03c76c35.avif') }}" alt="Rawayat" class="h-full w-auto object-contain brightness-0 invert">
+                        </div>
+                        <a href="https://rawayat.com.pk/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/90 font-medium hover:text-white transition drop-shadow-sm">Open live site →</a>
                     </div>
                 </div>
 
@@ -389,7 +408,7 @@
                 <div class="project-column group relative h-[65vh] lg:h-full overflow-hidden bg-[#58CC02] flex flex-col justify-between p-8 md:p-14 text-white cursor-pointer" data-project="laam">
                     <div class="absolute inset-0 z-0 scale-100 transition-transform duration-700 ease-out group-hover:scale-[1.02] overflow-hidden">
                         <div class="project-media-grid w-full h-full bg-[#4cb102] relative transition-all duration-500">
-                            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover" alt="Laam">
+                            <img src="{{ asset('assets/img/projects/laam.webp') }}" class="w-full h-full object-cover brightness-95" alt="Laam">
                         </div>
                         <div class="project-blur-layer absolute inset-0 bg-black/50 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500 flex flex-col justify-center px-6 md:px-16 text-left">
                             <div class="max-w-md space-y-4 transform translate-y-6 transition-transform duration-500 project-info-text">
@@ -409,9 +428,11 @@
                     <div class="custom-hover-circle absolute pointer-events-none opacity-0 scale-50 bg-white text-black font-semibold text-xs rounded-full hidden lg:flex items-center justify-center shadow-2xl z-30 transition-all duration-300 ease-out" style="width: 90px; height: 90px; transform: translate(-50%, -50%);">
                         <span class="circle-text font-bold">Visit</span>
                     </div>
-                    <div class="relative z-10 w-full pt-12 project-footer-meta">
-                        <h3 class="text-2xl md:text-3xl tracking-tight font-normal mb-1">Laam</h3>
-                        <a href="https://laam.pk/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/80 font-medium hover:text-white transition">Open live site →</a>
+                    <div class="relative z-10 w-full pt-12 project-footer-meta flex flex-col items-start gap-2">
+                        <div class="h-9 md:h-11 w-auto max-w-[150px] flex items-center justify-start filter drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+                            <img src="{{ asset('assets/img/brands/laam-clean.png') }}" alt="Laam" class="h-full w-auto object-contain brightness-0 invert">
+                        </div>
+                        <a href="https://laam.pk/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/90 font-medium hover:text-white transition drop-shadow-sm">Open live site →</a>
                     </div>
                 </div>
             </div>
@@ -422,7 +443,7 @@
                 <div class="project-column group relative h-[65vh] lg:h-full overflow-hidden border-b lg:border-b-0 lg:border-r border-zinc-200/40 bg-[#111111] flex flex-col justify-between p-8 md:p-14 text-white cursor-pointer" data-project="asandra">
                     <div class="absolute inset-0 z-0 scale-100 transition-transform duration-700 ease-out group-hover:scale-[1.02] overflow-hidden">
                         <div class="project-media-grid w-full h-full bg-[#1c1c1c] relative transition-all duration-500">
-                            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover grayscale brightness-90 contrast-125" alt="Asandra MD">
+                            <img src="{{ asset('assets/img/projects/asandra-md.webp') }}" class="w-full h-full object-cover brightness-95" alt="Asandra MD">
                         </div>
                         <div class="project-blur-layer absolute inset-0 bg-black/60 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500 flex flex-col justify-center px-6 md:px-16 text-left">
                             <div class="max-w-md space-y-4 transform translate-y-6 transition-transform duration-500 project-info-text">
@@ -442,9 +463,11 @@
                     <div class="custom-hover-circle absolute pointer-events-none opacity-0 scale-50 bg-white text-black font-semibold text-xs rounded-full hidden lg:flex items-center justify-center shadow-2xl z-30 transition-all duration-300 ease-out" style="width: 90px; height: 90px; transform: translate(-50%, -50%);">
                         <span class="circle-text font-bold">Visit</span>
                     </div>
-                    <div class="relative z-10 w-full pt-12 project-footer-meta">
-                        <h3 class="text-2xl md:text-3xl tracking-tight font-normal mb-1">Asandra MD</h3>
-                        <a href="https://asandra-md.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/80 font-medium hover:text-white transition">Open live site →</a>
+                    <div class="relative z-10 w-full pt-12 project-footer-meta flex flex-col items-start gap-2">
+                        <div class="h-9 md:h-11 w-auto max-w-[160px] flex items-center justify-start filter drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+                            <img src="{{ asset('assets/img/brands/asandra-black.png') }}" alt="Asandra MD" class="h-full w-auto object-contain brightness-0 invert">
+                        </div>
+                        <a href="https://asandra-md.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/90 font-medium hover:text-white transition drop-shadow-sm">Open live site →</a>
                     </div>
                 </div>
 
@@ -452,7 +475,7 @@
                 <div class="project-column group relative h-[65vh] lg:h-full overflow-hidden bg-[#0A0A0A] flex flex-col justify-between p-8 md:p-14 text-white cursor-pointer" data-project="echelon">
                     <div class="absolute inset-0 z-0 scale-100 transition-transform duration-700 ease-out group-hover:scale-[1.02] overflow-hidden">
                         <div class="project-media-grid w-full h-full bg-[#151515] relative transition-all duration-500">
-                            <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover" alt="Echelon Financial">
+                            <img src="{{ asset('assets/img/projects/echelon.jpg') }}" class="w-full h-full object-cover brightness-95" alt="Echelon Financial">
                         </div>
                         <div class="project-blur-layer absolute inset-0 bg-black/60 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-500 flex flex-col justify-center px-6 md:px-16 text-left">
                             <div class="max-w-md space-y-4 transform translate-y-6 transition-transform duration-500 project-info-text">
@@ -472,9 +495,11 @@
                     <div class="custom-hover-circle absolute pointer-events-none opacity-0 scale-50 bg-white text-black font-semibold text-xs rounded-full hidden lg:flex items-center justify-center shadow-2xl z-30 transition-all duration-300 ease-out" style="width: 90px; height: 90px; transform: translate(-50%, -50%);">
                         <span class="circle-text font-bold">Visit</span>
                     </div>
-                    <div class="relative z-10 w-full pt-12 project-footer-meta">
-                        <h3 class="text-2xl md:text-3xl tracking-tight font-normal mb-1">Echelon Financial</h3>
-                        <a href="https://echelonfinancial.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/80 font-medium hover:text-white transition">Open live site →</a>
+                    <div class="relative z-10 w-full pt-12 project-footer-meta flex flex-col items-start gap-2">
+                        <div class="h-9 md:h-11 w-auto max-w-[170px] flex items-center justify-start filter drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)]">
+                            <img src="{{ asset('assets/img/brands/ECHELON-LOGO-722x177px.webp') }}" alt="Echelon Financial" class="h-full w-auto object-contain brightness-0 invert">
+                        </div>
+                        <a href="https://echelonfinancial.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-xs text-white/90 font-medium hover:text-white transition drop-shadow-sm">Open live site →</a>
                     </div>
                 </div>
             </div>
@@ -521,7 +546,7 @@
                     @forelse ($graphicTiles as $tile)
                         @php $cover = $tile['cover']; @endphp
                         <div @if ($tile['slug']) id="{{ $tile['slug'] }}" @endif
-                             class="graphic-item group relative bg-zinc-100 rounded-2xl md:rounded-3xl overflow-hidden border border-zinc-200/60 shadow-sm hover:shadow-2xl transition-all duration-500 cursor-pointer transform hover:-translate-y-1 scroll-mt-28"
+                             class="graphic-item group relative bg-white rounded-2xl md:rounded-3xl overflow-hidden border border-zinc-200/70 shadow-sm hover:shadow-xl hover:border-zinc-300 transition-all duration-500 cursor-pointer transform hover:-translate-y-1.5 scroll-mt-28 flex flex-col justify-between"
                              data-category="{{ $tile['category'] }}"
                              data-kind="{{ $tile['kind'] }}"
                              data-title="{{ $tile['title'] }}"
@@ -581,17 +606,20 @@
                                 </div>
                             </div>
 
-                            @if ($tile['kind'] === 'project')
-                                <!-- Caption rail: a project earns a name on the card, not just on hover -->
-                                <div class="px-4 py-3 bg-white border-t border-zinc-200/60">
-                                    <h4 class="text-sm font-semibold tracking-tight text-neutral-950 truncate">{{ $tile['title'] }}</h4>
-                                    @if ($tile['client'] || $tile['year'])
-                                        <p class="text-[11px] text-neutral-500 truncate">
-                                            {{ collect([$tile['client'], $tile['year']])->filter()->implode(' · ') }}
-                                        </p>
-                                    @endif
+                            <!-- Caption rail: show title and metadata on all cards with clean premium styling -->
+                            <div class="px-4 py-3.5 bg-white border-t border-zinc-100 flex items-center justify-between gap-2">
+                                <div class="min-w-0 flex-1">
+                                    <h4 class="text-[13px] md:text-sm font-semibold tracking-tight text-neutral-900 truncate group-hover:text-black transition-colors">{{ $tile['title'] }}</h4>
+                                    <p class="text-[11px] text-neutral-400 font-medium truncate mt-0.5">
+                                        {{ collect([$tile['label'], $tile['client'], $tile['year']])->filter()->implode(' · ') }}
+                                    </p>
                                 </div>
-                            @endif
+                                @if ($tile['kind'] === 'project')
+                                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-zinc-100 text-zinc-600 text-[10px] font-semibold shrink-0">
+                                        {{ $tile['count'] }}
+                                    </span>
+                                @endif
+                            </div>
                         </div>
                     @empty
                         <p class="col-span-full text-sm text-neutral-500">
@@ -947,34 +975,52 @@
                     <p class="text-xs md:text-sm text-zinc-400 leading-relaxed max-w-sm">
                         The modern creative subscription model engineered for fast-growing enterprises, product teams, and high-velocity marketing pipelines.
                     </p>
+                    <div class="pt-3 flex items-center gap-3">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center hover:scale-110 shadow-md hover:shadow-lg transition-transform duration-300">
+                            <img src="{{ asset('assets/img/social/facebook.svg') }}" alt="Facebook" class="w-full h-full object-cover">
+                        </a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center hover:scale-110 shadow-md hover:shadow-lg transition-transform duration-300">
+                            <img src="{{ asset('assets/img/social/instagram.svg') }}" alt="Instagram" class="w-full h-full object-cover">
+                        </a>
+                        <a href="https://t.me" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center hover:scale-110 shadow-md hover:shadow-lg transition-transform duration-300">
+                            <img src="{{ asset('assets/img/social/telegram.svg') }}" alt="Telegram" class="w-full h-full object-cover">
+                        </a>
+                    </div>
                 </div>
                 <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                     <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Platform</h4>
                     <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                        <li><a href="#" class="hover:text-white transition">Capabilities</a></li>
-                        <li><a href="#" class="hover:text-white transition">How it Works</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Capabilities</a></li>
+                        <li><a href="{{ route('ourwork') }}" class="hover:text-white transition">How it Works</a></li>
                         <li><a href="{{ route('pricing') }}" class="hover:text-white transition">Pricing Models</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Integrations</a></li>
                     </ul>
                 </div>
                 <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                     <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Solutions</h4>
                     <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                        <li><a href="#" class="hover:text-white transition">Enterprise Scale</a></li>
-                        <li><a href="#" class="hover:text-white transition">Growth Marketing</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Enterprise Scale</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Growth Marketing</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">Product Design</a></li>
+                        <li><a href="{{ route('services') }}" class="hover:text-white transition">For Agencies</a></li>
                     </ul>
                 </div>
                 <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                     <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Resources</h4>
                     <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                        <li><a href="#" class="hover:text-white transition">Case Studies</a></li>
-                        <li><a href="#" class="hover:text-white transition">Design Ops Guides</a></li>
+                        <li><a href="{{ route('ourwork') }}" class="hover:text-white transition">Case Studies</a></li>
+                        <li><a href="{{ route('whyus') }}" class="hover:text-white transition">Design Ops Guides</a></li>
+                        <li><a href="{{ route('whyus') }}" class="hover:text-white transition">Journal & News</a></li>
+                        <li><a href="{{ route('whyus') }}" class="hover:text-white transition">Careers</a></li>
                     </ul>
                 </div>
                 <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                     <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Support</h4>
                     <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
-                        <li><a href="#" class="hover:text-white transition">Help Desk</a></li>
+                        <li><a href="{{ route('contact') }}" class="hover:text-white transition">Contact Us</a></li>
+                        <li><a href="{{ route('contact') }}" class="hover:text-white transition">Help Desk</a></li>
+                        <li><a href="{{ route('contact') }}" class="hover:text-white transition">System Status</a></li>
+                        <li><a href="{{ route('contact') }}" class="hover:text-white transition">Security Vault</a></li>
                     </ul>
                 </div>
             </div>
@@ -1045,7 +1091,7 @@
             const clone = marqueeWrapper.cloneNode(true);
             marqueeContainer.appendChild(clone);
 
-            let baseVelocity = 0.4; 
+            let baseVelocity = 0.22; 
             let currentX = 0;
 
             function updateMarquee() {
@@ -1064,17 +1110,17 @@
                 start: "top bottom",
                 end: "bottom top",
                 onUpdate: (self) => {
-                    let scrollVelocity = Math.abs(self.getVelocity() * 0.04);
-                    let targetVelocity = 0.4 + Math.min(scrollVelocity, 6);
+                    let scrollVelocity = Math.abs(self.getVelocity() * 0.02);
+                    let targetVelocity = 0.22 + Math.min(scrollVelocity, 2.5);
                     
                     gsap.to({ v: baseVelocity }, {
                         v: targetVelocity,
-                        duration: 0.25,
+                        duration: 0.35,
                         onUpdate: function() { baseVelocity = this.targets()[0].v; }
                     });
                 },
-                onLeave: () => { baseVelocity = 0.4; },
-                onEnterBack: () => { baseVelocity = 0.4; }
+                onLeave: () => { baseVelocity = 0.22; },
+                onEnterBack: () => { baseVelocity = 0.22; }
             });
 
             // ================= PREMIUM 8-PROJECTS SHOWCASE INTERACTIVE LOGIC =================

@@ -98,6 +98,9 @@
             <a href="{{ route('pricing') }}" class="mobile-nav-link text-neutral-200 hover:text-white transition duration-300 flex items-center justify-between group py-2 border-b border-neutral-900">
                 <span>Pricing</span> <span class="text-2xl text-neutral-500 group-hover:text-white transition">→</span>
             </a>
+            <a href="{{ route('enterprise') }}" class="mobile-nav-link text-neutral-200 hover:text-white transition duration-300 flex items-center justify-between group py-2 border-b border-neutral-900">
+                <span>Enterprise</span> <span class="text-2xl text-neutral-500 group-hover:text-white transition">→</span>
+            </a>
         </nav>
 
         <div class="mobile-nav-footer w-full flex flex-col space-y-4 pt-6 border-t border-neutral-900">
@@ -120,6 +123,7 @@
                 <a href="{{ route('ourwork') }}" class="hover:text-white transition duration-200">Our work</a>
                 <a href="{{ route('whyus') }}" class="hover:text-white transition duration-200 flex items-center gap-1">Why us </a>
                 <a href="{{ route('pricing') }}" class="hover:text-white transition duration-200">Pricing</a>
+                <a href="{{ route('enterprise') }}" class="hover:text-white transition duration-200">Enterprise</a>
             </nav>
             
             <div class="flex items-center space-x-4 shrink-0">
@@ -193,88 +197,88 @@
         <div class="absolute inset-y-0 right-0 w-16 md:w-32 bg-gradient-to-l from-white via-white/80 to-transparent z-10 pointer-events-none"></div>
 
         <div class="brand-track-container w-full overflow-hidden flex">
-            <div class="brand-marquee-row-right flex items-center space-x-12 md:space-x-20 w-max whitespace-nowrap py-2">
+            <div class="brand-marquee-row-right flex items-center space-x-8 md:space-x-12 w-max whitespace-nowrap py-2">
                 
-                <div class="flex items-center space-x-10 md:space-x-16 shrink-0">
-                    <span class="text-base md:text-xl font-medium tracking-wide text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">WolaNin <span class="font-light italic text-neutral-500">Aesthetics</span></span>
-                    <span class="text-lg md:text-2xl font-black italic tracking-tighter text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-serif">YY.</span>
-                    <span class="text-xs md:text-base font-bold tracking-widest uppercase text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Laser Zentrum</span>
-                    <span class="text-lg md:text-2xl font-semibold tracking-tight text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Asandra<span class="font-normal text-sm align-super">MD</span></span>
-                    <span class="text-xl md:text-3xl font-extrabold tracking-tighter text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-mono lowercase">lvate</span>
-                    <span class="text-base md:text-xl font-bold tracking-wide text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-sans border-b-2 border-neutral-400">Our Real Success</span>
-                    <span class="text-base md:text-xl font-black tracking-tight text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans uppercase">High Key</span>
-                    <span class="text-sm md:text-lg font-medium tracking-normal text-neutral-700 opacity-85 hover:opacity-100 transition-opacity duration-300 font-serif">Roof Plumber <span class="font-bold text-neutral-900">Sydney</span></span>
-                    <span class="text-base md:text-xl font-semibold tracking-widest uppercase text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Ammanah</span>
-                    <span class="text-lg md:text-2xl font-light tracking-tight text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-mono">scribble_mh</span>
-                    <span class="text-xl md:text-3xl font-black text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-serif italic">Miras</span>
-                    <span class="text-base md:text-xl font-bold tracking-widest uppercase text-neutral-700 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Rawayat</span>
-                    <span class="text-2xl md:text-4xl font-extralight tracking-widest text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-sans">LAAM</span>
-                    <span class="text-base md:text-xl font-extrabold tracking-tight text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Echelon<span class="font-light text-neutral-500">Financial</span></span>
-                    <span class="text-lg md:text-2xl font-bold tracking-tighter text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">yingli <span class="font-light">solar</span></span>
-                    <span class="text-base md:text-xl font-medium italic tracking-wide text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-serif">Sundial Home</span>
+                <div class="flex items-center gap-5 md:gap-7 shrink-0">
+                    <img src="{{ asset('assets/img/brands/Logo-Wolanin-MD-Aesthetics-green-1.png') }}" alt="WolaNin Aesthetics" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/YY_black.svg') }}" alt="YY Aesthetics" class="h-8 md:h-10 w-auto max-w-[70px] md:max-w-[90px] object-contain shrink-0 filter contrast-125 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/Bildschirmfoto_2026-08-21_um_14.28.06_1200x.webp') }}" alt="Laser Zentrum Heidelberg" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[175px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/asandra-black.png') }}" alt="Asandra MD" class="h-8 md:h-10 w-auto max-w-[125px] md:max-w-[155px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Screenshot_2024-08-05_163649-removebg-preview-1.webp') }}" alt="Lvate" class="h-8 md:h-10 w-auto max-w-[105px] md:max-w-[130px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Website-Logo-Deisgn3d-Realsuccess.png') }}" alt="Our Real Success" class="h-9 md:h-11 w-auto max-w-[125px] md:max-w-[160px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/1669607025592.png') }}" alt="High Key Agency" class="h-8 md:h-10 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/RoofPlumbingLogo.webp') }}" alt="Roof Plumber Sydney" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/main_logo2.png') }}" alt="Ammanah Legal" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/text-scrib-scaled.png') }}" alt="Scribble MH" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/miras-clean.png') }}" alt="Miras" class="h-8 md:h-10 w-auto max-w-[110px] md:max-w-[135px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/rawayat-sng-logo_852e6ecd-adb3-411c-99f2-779d03c76c35.avif') }}" alt="Rawayat" class="h-9 md:h-11 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-8px] md:mr-[-14px]">
+                    <img src="{{ asset('assets/img/brands/ECHELON-LOGO-722x177px.webp') }}" alt="Echelon Financial" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/laam-clean.png') }}" alt="Laam" class="h-7 md:h-9 w-auto max-w-[110px] md:max-w-[140px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/logo-1.png') }}" alt="Yingli Solar" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/sundial-black.png') }}" alt="Sundial Home" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
                 </div>
 
-                <div class="flex items-center space-x-10 md:space-x-16 shrink-0" aria-hidden="true">
-                    <span class="text-base md:text-xl font-medium tracking-wide text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">WolaNin <span class="font-light italic text-neutral-500">Aesthetics</span></span>
-                    <span class="text-lg md:text-2xl font-black italic tracking-tighter text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-serif">YY.</span>
-                    <span class="text-xs md:text-base font-bold tracking-widest uppercase text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Laser Zentrum</span>
-                    <span class="text-lg md:text-2xl font-semibold tracking-tight text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Asandra<span class="font-normal text-sm align-super">MD</span></span>
-                    <span class="text-xl md:text-3xl font-extrabold tracking-tighter text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-mono lowercase">lvate</span>
-                    <span class="text-base md:text-xl font-bold tracking-wide text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-sans border-b-2 border-neutral-400">Our Real Success</span>
-                    <span class="text-base md:text-xl font-black tracking-tight text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans uppercase">High Key</span>
-                    <span class="text-sm md:text-lg font-medium tracking-normal text-neutral-700 opacity-85 hover:opacity-100 transition-opacity duration-300 font-serif">Roof Plumber <span class="font-bold text-neutral-900">Sydney</span></span>
-                    <span class="text-base md:text-xl font-semibold tracking-widest uppercase text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Ammanah</span>
-                    <span class="text-lg md:text-2xl font-light tracking-tight text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-mono">scribble_mh</span>
-                    <span class="text-xl md:text-3xl font-black text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-serif italic">Miras</span>
-                    <span class="text-base md:text-xl font-bold tracking-widest uppercase text-neutral-700 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Rawayat</span>
-                    <span class="text-2xl md:text-4xl font-extralight tracking-widest text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-sans">LAAM</span>
-                    <span class="text-base md:text-xl font-extrabold tracking-tight text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Echelon<span class="font-light text-neutral-500">Financial</span></span>
-                    <span class="text-lg md:text-2xl font-bold tracking-tighter text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">yingli <span class="font-light">solar</span></span>
-                    <span class="text-base md:text-xl font-medium italic tracking-wide text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-serif">Sundial Home</span>
+                <div class="flex items-center gap-5 md:gap-7 shrink-0" aria-hidden="true">
+                    <img src="{{ asset('assets/img/brands/Logo-Wolanin-MD-Aesthetics-green-1.png') }}" alt="WolaNin Aesthetics" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/YY_black.svg') }}" alt="YY Aesthetics" class="h-8 md:h-10 w-auto max-w-[70px] md:max-w-[90px] object-contain shrink-0 filter contrast-125 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/Bildschirmfoto_2026-08-21_um_14.28.06_1200x.webp') }}" alt="Laser Zentrum Heidelberg" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[175px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/asandra-black.png') }}" alt="Asandra MD" class="h-8 md:h-10 w-auto max-w-[125px] md:max-w-[155px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Screenshot_2024-08-05_163649-removebg-preview-1.webp') }}" alt="Lvate" class="h-8 md:h-10 w-auto max-w-[105px] md:max-w-[130px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Website-Logo-Deisgn3d-Realsuccess.png') }}" alt="Our Real Success" class="h-9 md:h-11 w-auto max-w-[125px] md:max-w-[160px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/1669607025592.png') }}" alt="High Key Agency" class="h-8 md:h-10 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/RoofPlumbingLogo.webp') }}" alt="Roof Plumber Sydney" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/main_logo2.png') }}" alt="Ammanah Legal" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/text-scrib-scaled.png') }}" alt="Scribble MH" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/miras-clean.png') }}" alt="Miras" class="h-8 md:h-10 w-auto max-w-[110px] md:max-w-[135px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/rawayat-sng-logo_852e6ecd-adb3-411c-99f2-779d03c76c35.avif') }}" alt="Rawayat" class="h-9 md:h-11 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-8px] md:mr-[-14px]">
+                    <img src="{{ asset('assets/img/brands/ECHELON-LOGO-722x177px.webp') }}" alt="Echelon Financial" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/laam-clean.png') }}" alt="Laam" class="h-7 md:h-9 w-auto max-w-[110px] md:max-w-[140px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/logo-1.png') }}" alt="Yingli Solar" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/sundial-black.png') }}" alt="Sundial Home" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
                 </div>
 
             </div>
         </div>
 
         <div class="brand-track-container w-full overflow-hidden flex">
-            <div class="brand-marquee-row-left flex items-center space-x-12 md:space-x-20 w-max whitespace-nowrap py-2">
+            <div class="brand-marquee-row-left flex items-center space-x-8 md:space-x-12 w-max whitespace-nowrap py-2">
                 
-                <div class="flex items-center space-x-10 md:space-x-16 shrink-0">
-                    <span class="text-base md:text-xl font-medium italic tracking-wide text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-serif">Sundial Home</span>
-                    <span class="text-base md:text-xl font-bold tracking-widest uppercase text-neutral-700 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Rawayat</span>
-                    <span class="text-base md:text-xl font-semibold tracking-widest uppercase text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Ammanah</span>
-                    <span class="text-base md:text-xl font-bold tracking-wide text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-sans border-b-2 border-neutral-400">Our Real Success</span>
-                    <span class="text-lg md:text-2xl font-semibold tracking-tight text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Asandra<span class="font-normal text-sm align-super">MD</span></span>
-                    <span class="text-base md:text-xl font-medium tracking-wide text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">WolaNin <span class="font-light italic text-neutral-500">Aesthetics</span></span>
-                    <span class="text-lg md:text-2xl font-bold tracking-tighter text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">yingli <span class="font-light">solar</span></span>
-                    <span class="text-2xl md:text-4xl font-extralight tracking-widest text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-sans">LAAM</span>
-                    <span class="text-lg md:text-2xl font-light tracking-tight text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-mono">scribble_mh</span>
-                    <span class="text-base md:text-xl font-black tracking-tight text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans uppercase">High Key</span>
-                    <span class="text-xl md:text-3xl font-extrabold tracking-tighter text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-mono lowercase">lvate</span>
-                    <span class="text-lg md:text-2xl font-black italic tracking-tighter text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-serif">YY.</span>
-                    <span class="text-base md:text-xl font-extrabold tracking-tight text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Echelon<span class="font-light text-neutral-500">Financial</span></span>
-                    <span class="text-xl md:text-3xl font-black text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-serif italic">Miras</span>
-                    <span class="text-sm md:text-lg font-medium tracking-normal text-neutral-700 opacity-85 hover:opacity-100 transition-opacity duration-300 font-serif">Roof Plumber <span class="font-bold text-neutral-900">Sydney</span></span>
-                    <span class="text-xs md:text-base font-bold tracking-widest uppercase text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Laser Zentrum</span>
+                <div class="flex items-center gap-5 md:gap-7 shrink-0">
+                    <img src="{{ asset('assets/img/brands/sundial-black.png') }}" alt="Sundial Home" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/rawayat-sng-logo_852e6ecd-adb3-411c-99f2-779d03c76c35.avif') }}" alt="Rawayat" class="h-9 md:h-11 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-8px] md:mr-[-14px]">
+                    <img src="{{ asset('assets/img/brands/ECHELON-LOGO-722x177px.webp') }}" alt="Echelon Financial" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/laam-clean.png') }}" alt="Laam" class="h-7 md:h-9 w-auto max-w-[110px] md:max-w-[140px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/main_logo2.png') }}" alt="Ammanah Legal" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/miras-clean.png') }}" alt="Miras" class="h-8 md:h-10 w-auto max-w-[110px] md:max-w-[135px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/text-scrib-scaled.png') }}" alt="Scribble MH" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Website-Logo-Deisgn3d-Realsuccess.png') }}" alt="Our Real Success" class="h-9 md:h-11 w-auto max-w-[125px] md:max-w-[160px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/asandra-black.png') }}" alt="Asandra MD" class="h-8 md:h-10 w-auto max-w-[125px] md:max-w-[155px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Logo-Wolanin-MD-Aesthetics-green-1.png') }}" alt="WolaNin Aesthetics" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/YY_black.svg') }}" alt="YY Aesthetics" class="h-8 md:h-10 w-auto max-w-[70px] md:max-w-[90px] object-contain shrink-0 filter contrast-125 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/logo-1.png') }}" alt="Yingli Solar" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/1669607025592.png') }}" alt="High Key Agency" class="h-8 md:h-10 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Screenshot_2024-08-05_163649-removebg-preview-1.webp') }}" alt="Lvate" class="h-8 md:h-10 w-auto max-w-[105px] md:max-w-[130px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/RoofPlumbingLogo.webp') }}" alt="Roof Plumber Sydney" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Bildschirmfoto_2026-08-21_um_14.28.06_1200x.webp') }}" alt="Laser Zentrum Heidelberg" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[175px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
                 </div>
 
-                <div class="flex items-center space-x-10 md:space-x-16 shrink-0" aria-hidden="true">
-                    <span class="text-base md:text-xl font-medium italic tracking-wide text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-serif">Sundial Home</span>
-                    <span class="text-base md:text-xl font-bold tracking-widest uppercase text-neutral-700 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Rawayat</span>
-                    <span class="text-base md:text-xl font-semibold tracking-widest uppercase text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Ammanah</span>
-                    <span class="text-base md:text-xl font-bold tracking-wide text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-sans border-b-2 border-neutral-400">Our Real Success</span>
-                    <span class="text-lg md:text-2xl font-semibold tracking-tight text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Asandra<span class="font-normal text-sm align-super">MD</span></span>
-                    <span class="text-base md:text-xl font-medium tracking-wide text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">WolaNin <span class="font-light italic text-neutral-500">Aesthetics</span></span>
-                    <span class="text-lg md:text-2xl font-bold tracking-tighter text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">yingli <span class="font-light">solar</span></span>
-                    <span class="text-2xl md:text-4xl font-extralight tracking-widest text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-sans">LAAM</span>
-                    <span class="text-lg md:text-2xl font-light tracking-tight text-neutral-800 opacity-85 hover:opacity-100 transition-opacity duration-300 font-mono">scribble_mh</span>
-                    <span class="text-base md:text-xl font-black tracking-tight text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans uppercase">High Key</span>
-                    <span class="text-xl md:text-3xl font-extrabold tracking-tighter text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-mono lowercase">lvate</span>
-                    <span class="text-lg md:text-2xl font-black italic tracking-tighter text-neutral-900 opacity-90 hover:opacity-100 transition-opacity duration-300 font-serif">YY.</span>
-                    <span class="text-base md:text-xl font-extrabold tracking-tight text-neutral-800 opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Echelon<span class="font-light text-neutral-500">Financial</span></span>
-                    <span class="text-xl md:text-3xl font-black text-neutral-900 opacity-95 hover:opacity-100 transition-opacity duration-300 font-serif italic">Miras</span>
-                    <span class="text-sm md:text-lg font-medium tracking-normal text-neutral-700 opacity-85 hover:opacity-100 transition-opacity duration-300 font-serif">Roof Plumber <span class="font-bold text-neutral-900">Sydney</span></span>
-                    <span class="text-xs md:text-base font-bold tracking-widest uppercase text-neutral-700 bg-neutral-100 px-2 py-0.5 rounded opacity-90 hover:opacity-100 transition-opacity duration-300 font-sans">Laser Zentrum</span>
+                <div class="flex items-center gap-5 md:gap-7 shrink-0" aria-hidden="true">
+                    <img src="{{ asset('assets/img/brands/sundial-black.png') }}" alt="Sundial Home" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/rawayat-sng-logo_852e6ecd-adb3-411c-99f2-779d03c76c35.avif') }}" alt="Rawayat" class="h-9 md:h-11 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-8px] md:mr-[-14px]">
+                    <img src="{{ asset('assets/img/brands/ECHELON-LOGO-722x177px.webp') }}" alt="Echelon Financial" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/laam-clean.png') }}" alt="Laam" class="h-7 md:h-9 w-auto max-w-[110px] md:max-w-[140px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/main_logo2.png') }}" alt="Ammanah Legal" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/miras-clean.png') }}" alt="Miras" class="h-8 md:h-10 w-auto max-w-[110px] md:max-w-[135px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/text-scrib-scaled.png') }}" alt="Scribble MH" class="h-8 md:h-10 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Website-Logo-Deisgn3d-Realsuccess.png') }}" alt="Our Real Success" class="h-9 md:h-11 w-auto max-w-[125px] md:max-w-[160px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/asandra-black.png') }}" alt="Asandra MD" class="h-8 md:h-10 w-auto max-w-[125px] md:max-w-[155px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Logo-Wolanin-MD-Aesthetics-green-1.png') }}" alt="WolaNin Aesthetics" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/YY_black.svg') }}" alt="YY Aesthetics" class="h-8 md:h-10 w-auto max-w-[70px] md:max-w-[90px] object-contain shrink-0 filter contrast-125 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300 mr-[-6px] md:mr-[-10px]">
+                    <img src="{{ asset('assets/img/brands/logo-1.png') }}" alt="Yingli Solar" class="h-9 md:h-11 w-auto max-w-[120px] md:max-w-[150px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/1669607025592.png') }}" alt="High Key Agency" class="h-8 md:h-10 w-auto max-w-[115px] md:max-w-[145px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Screenshot_2024-08-05_163649-removebg-preview-1.webp') }}" alt="Lvate" class="h-8 md:h-10 w-auto max-w-[105px] md:max-w-[130px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/RoofPlumbingLogo.webp') }}" alt="Roof Plumber Sydney" class="h-9 md:h-11 w-auto max-w-[130px] md:max-w-[165px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
+                    <img src="{{ asset('assets/img/brands/Bildschirmfoto_2026-08-21_um_14.28.06_1200x.webp') }}" alt="Laser Zentrum Heidelberg" class="h-9 md:h-11 w-auto max-w-[135px] md:max-w-[175px] object-contain shrink-0 filter contrast-125 brightness-105 opacity-90 hover:opacity-100 hover:scale-105 drop-shadow-[0_1px_4px_rgba(0,0,0,0.06)] transition-all duration-300">
                 </div>
 
             </div>
@@ -1310,52 +1314,56 @@
                 <p class="text-xs md:text-sm text-zinc-400 leading-relaxed max-w-sm">
                     The modern creative subscription model engineered for fast-growing enterprises, product teams, and high-velocity marketing pipelines.
                 </p>
-                <div class="pt-2 flex items-center gap-3.5 text-zinc-500">
-                    <a href="#twitter" class="hover:text-white transition text-xs">Twitter</a>
-                    <span class="text-zinc-800">•</span>
-                    <a href="#linkedin" class="hover:text-white transition text-xs">LinkedIn</a>
-                    <span class="text-zinc-800">•</span>
-                    <a href="#instagram" class="hover:text-white transition text-xs">Instagram</a>
+                <div class="pt-3 flex items-center gap-3">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center hover:scale-110 shadow-md hover:shadow-lg transition-transform duration-300">
+                        <img src="{{ asset('assets/img/social/facebook.svg') }}" alt="Facebook" class="w-full h-full object-cover">
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center hover:scale-110 shadow-md hover:shadow-lg transition-transform duration-300">
+                        <img src="{{ asset('assets/img/social/instagram.svg') }}" alt="Instagram" class="w-full h-full object-cover">
+                    </a>
+                    <a href="https://t.me" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-9 h-9 rounded-full overflow-hidden flex items-center justify-center hover:scale-110 shadow-md hover:shadow-lg transition-transform duration-300">
+                        <img src="{{ asset('assets/img/social/telegram.svg') }}" alt="Telegram" class="w-full h-full object-cover">
+                    </a>
                 </div>
             </div>
 
             <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                 <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Platform</h4>
                 <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                    <li><a href="#capabilities" class="hover:text-white transition-colors duration-200">Capabilities</a></li>
-                    <li><a href="#how-it-works" class="hover:text-white transition-colors duration-200">How it Works</a></li>
+                    <li><a href="{{ route('services') }}" class="hover:text-white transition-colors duration-200">Capabilities</a></li>
+                    <li><a href="{{ route('ourwork') }}" class="hover:text-white transition-colors duration-200">How it Works</a></li>
                     <li><a href="{{ route('pricing') }}" class="hover:text-white transition-colors duration-200">Pricing Models</a></li>
-                    <li><a href="#integrations" class="hover:text-white transition-colors duration-200">Integrations</a></li>
+                    <li><a href="{{ route('services') }}" class="hover:text-white transition-colors duration-200">Integrations</a></li>
                 </ul>
             </div>
 
             <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                 <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Solutions</h4>
                 <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                    <li><a href="#enterprise" class="hover:text-white transition-colors duration-200">Enterprise Scale</a></li>
-                    <li><a href="#growth-marketing" class="hover:text-white transition-colors duration-200">Growth Marketing</a></li>
-                    <li><a href="#product-teams" class="hover:text-white transition-colors duration-200">Product Design</a></li>
-                    <li><a href="#agencies" class="hover:text-white transition-colors duration-200">For Agencies</a></li>
+                    <li><a href="{{ route('services') }}" class="hover:text-white transition-colors duration-200">Enterprise Scale</a></li>
+                    <li><a href="{{ route('services') }}" class="hover:text-white transition-colors duration-200">Growth Marketing</a></li>
+                    <li><a href="{{ route('services') }}" class="hover:text-white transition-colors duration-200">Product Design</a></li>
+                    <li><a href="{{ route('services') }}" class="hover:text-white transition-colors duration-200">For Agencies</a></li>
                 </ul>
             </div>
 
             <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                 <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Resources</h4>
                 <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                    <li><a href="#case-studies" class="hover:text-white transition-colors duration-200">Case Studies</a></li>
-                    <li><a href="#design-ops" class="hover:text-white transition-colors duration-200">Design Ops Guides</a></li>
-                    <li><a href="#blog" class="hover:text-white transition-colors duration-200">Journal & News</a></li>
-                    <li><a href="#careers" class="hover:text-white transition-colors duration-200">Careers</a></li>
+                    <li><a href="{{ route('ourwork') }}" class="hover:text-white transition-colors duration-200">Case Studies</a></li>
+                    <li><a href="{{ route('whyus') }}" class="hover:text-white transition-colors duration-200">Design Ops Guides</a></li>
+                    <li><a href="{{ route('whyus') }}" class="hover:text-white transition-colors duration-200">Journal & News</a></li>
+                    <li><a href="{{ route('whyus') }}" class="hover:text-white transition-colors duration-200">Careers</a></li>
                 </ul>
             </div>
 
             <div class="col-span-1 md:col-span-2 lg:col-span-2 space-y-4">
                 <h4 class="text-xs font-semibold tracking-wider text-zinc-500 uppercase">Support</h4>
                 <ul class="space-y-2.5 text-xs md:text-sm text-zinc-400">
-                    <li><a href="#contact" class="hover:text-white transition-colors duration-200">Contact Us</a></li>
-                    <li><a href="#help-center" class="hover:text-white transition-colors duration-200">Help Desk</a></li>
-                    <li><a href="#status" class="hover:text-white transition-colors duration-200">System Status</a></li>
-                    <li><a href="#security" class="hover:text-white transition-colors duration-200">Security Vault</a></li>
+                    <li><a href="{{ route('contact') }}" class="hover:text-white transition-colors duration-200 text-white font-medium">Contact Us</a></li>
+                    <li><a href="{{ route('contact') }}" class="hover:text-white transition-colors duration-200">Help Desk</a></li>
+                    <li><a href="{{ route('contact') }}" class="hover:text-white transition-colors duration-200">System Status</a></li>
+                    <li><a href="{{ route('contact') }}" class="hover:text-white transition-colors duration-200">Security Vault</a></li>
                 </ul>
             </div>
 
@@ -1384,12 +1392,14 @@
     <script>
         // 1. REAL PORTFOLIO PROJECTS FROM THE CLIENT WORK LIST
         const portfolioProjects = [
-            { bg: 'bg-zinc-900', text: 'WolaNin Aesthetics', subtitle: 'WordPress • Aesthetics', link: 'https://wolanin-aesthetics.de/', img: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400&auto=format&fit=crop&q=60' },
-            { bg: 'bg-zinc-800', text: 'YY Aesthetics', subtitle: 'WordPress • Beauty', link: 'https://yyaesthetics.com/en/', img: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&auto=format&fit=crop&q=60' },
-            { bg: 'bg-zinc-700', text: 'Laser Zentrum Heidelberg', subtitle: 'WordPress • Medical', link: 'https://laserzentrum-heidelberg.de/', img: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&auto=format&fit=crop&q=60' },
-            { bg: 'bg-zinc-900', text: 'Miras', subtitle: 'Shopify • Fashion', link: 'https://miras.com.pk/', img: 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&auto=format&fit=crop&q=60' },
-            { bg: 'bg-zinc-800', text: 'Rawayat', subtitle: 'Shopify • Lifestyle', link: 'https://rawayat.com.pk/', img: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&auto=format&fit=crop&q=60' },
-            { bg: 'bg-zinc-700', text: 'Laam', subtitle: 'Shopify • Retail', link: 'https://laam.pk/', img: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&auto=format&fit=crop&q=60' }
+            { bg: 'bg-[#FF5200]', text: 'WolaNin Aesthetics', subtitle: 'WordPress • Aesthetics', link: 'https://wolanin-aesthetics.de/', img: "{{ asset('assets/img/projects/wolanin.jpg') }}" },
+            { bg: 'bg-[#00A4EF]', text: 'YY Aesthetics', subtitle: 'WordPress • Beauty', link: 'https://yyaesthetics.com/en/', img: "{{ asset('assets/img/projects/yy-aesthetics.jpg') }}" },
+            { bg: 'bg-zinc-800', text: 'Laser Zentrum Heidelberg', subtitle: 'WordPress • Medical', link: 'https://laserzentrum-heidelberg.de/', img: "{{ asset('assets/img/projects/laserzentrum.webp') }}" },
+            { bg: 'bg-[#635BFF]', text: 'Miras', subtitle: 'Shopify • Fashion', link: 'https://miras.com.pk/', img: "{{ asset('assets/img/projects/miras.webp') }}" },
+            { bg: 'bg-[#FF5A5F]', text: 'Rawayat', subtitle: 'Shopify • Lifestyle', link: 'https://rawayat.com.pk/', img: "{{ asset('assets/img/projects/rawayat.jpg') }}" },
+            { bg: 'bg-[#58CC02]', text: 'Laam', subtitle: 'Shopify • Retail', link: 'https://laam.pk/', img: "{{ asset('assets/img/projects/laam.webp') }}" },
+            { bg: 'bg-zinc-900', text: 'Asandra MD', subtitle: 'Custom • Healthcare', link: 'https://asandra-md.com/', img: "{{ asset('assets/img/projects/asandra-md.webp') }}" },
+            { bg: 'bg-zinc-950', text: 'Echelon Financial', subtitle: 'Custom • Finance', link: 'https://echelonfinancial.com/', img: "{{ asset('assets/img/projects/echelon.jpg') }}" }
         ];
 
         // 2. CARD GENERATOR ENGINE
